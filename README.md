@@ -206,7 +206,7 @@ src/
 
 ### 💾 Data Persistence
 
-* **LocalStorage**
+* **LocalStorage & Supabase**
 
   * Stores invoices
   * Stores theme preference
@@ -222,7 +222,7 @@ src/
 
 While the project supports LocalStorage persistence, I also structured the app in a way that allows easy backend integration using:
 
-* Node.js + Express (REST API ready structure)
+* Supabase Integration to store, CRUD Scalability
 * API abstraction layer for scalability
 
 ---
@@ -329,7 +329,7 @@ npm run dev
 ## ⚖️ **Trade-offs & Decisions**
 
 * Chose **Context API over Redux** for simplicity and scalability
-* Used **LocalStorage** instead of backend for faster implementation
+* Used **Supabase** backend integration for faster implementation
 * Prioritized **clean architecture** over adding unnecessary libraries
 
 ---
