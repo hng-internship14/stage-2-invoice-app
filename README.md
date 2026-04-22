@@ -303,7 +303,7 @@ My approach was structured and iterative:
 git clone https://github.com/hng-internship14/stage-2-invoice-app
 
 # Navigate into project
-cd invoice-app
+cd stage-2-invoice-app
 
 # Install dependencies
 npm install
