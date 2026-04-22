@@ -300,7 +300,7 @@ My approach was structured and iterative:
 
 ```bash
 # Clone repository
-git clone <your-repo-url>
+git clone https://github.com/hng-internship14/stage-2-invoice-app
 
 # Navigate into project
 cd invoice-app
@@ -316,13 +316,13 @@ npm run dev
 
 ## 🌐 **Live Demo**
 
-👉 []
+👉 [https://stage-2-invoice-app.vercel.app/]
 
 ---
 
 ## 📁 **GitHub Repository**
 
-👉 []
+👉 [https://github.com/hng-internship14/stage-2-invoice-app]
 
 ---
 
